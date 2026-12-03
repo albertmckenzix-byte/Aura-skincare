@@ -1,0 +1,79 @@
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff2/IRANSansWeb_UltraLight.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff/IRANSansWeb_UltraLight.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff2/IRANSansWeb_Light.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff/IRANSansWeb_Light.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff2/IRANSansWeb.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff/IRANSansWeb.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff2/IRANSansWeb_Medium.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff/IRANSansWeb_Medium.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff2/IRANSansWeb_Bold.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/iransans@1.0.0/woff/IRANSansWeb_Bold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'B Nazanin';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: local('B Nazanin'),
+       local('BNazanin'),
+       url('https://cdn.jsdelivr.net/npm/@raha.group/persian-fonts@1.0.3/Nazanin.regular.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/@raha.group/persian-fonts@1.0.3/Nazanin.regular.ttf') format('truetype');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+
+  body {
+    background-color: #FAF8F5;
+    font-family: 'IRANSans', 'Inter', sans-serif;
+    color: #1c1917;
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'IRANSans', 'Cormorant Garamond', serif;
+  }
+}
